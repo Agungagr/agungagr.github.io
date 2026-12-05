@@ -31,7 +31,9 @@ aside.side{display:flex;flex-direction:column;gap:18px}
 .box li a{color:var(--ink);font-weight:600}.box li a:hover{color:var(--acc)}
 .box p{margin:0;font-size:.93rem;color:var(--mut);line-height:1.8}
 h2.sec{font-size:1.5rem;margin:30px 0 14px;border-right:5px solid var(--acc);padding-right:12px}
-.catgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:10px;margin-bottom:10px}
+.catgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:10px}
+.catgrid a:last-child:nth-child(odd){grid-column:1/-1}
+h2.sec,article.post h3[id],[id]{scroll-margin-top:90px}
 .catgrid a{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 8px;text-align:center;color:var(--ink);line-height:1.5}
 .catgrid a:hover{border-color:var(--acc);text-decoration:none}
 .catgrid i{font-style:normal;font-size:1.5rem;display:block}.catgrid b{display:block;font-size:.9rem}.catgrid small{color:var(--mut);font-size:.78rem}
@@ -66,4 +68,4 @@ footer.f{background:#14202b;color:#cfd6dd;margin-top:40px;padding:30px 0;font-si
 footer.f a{color:#fff}footer.f .row{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between}
 footer.f .disc{margin-top:14px;padding-top:14px;border-top:1px solid #2c3b49;font-weight:700;color:#fff}
 @media(max-width:1000px){.home-top,.pagegrid{grid-template-columns:minmax(0,1fr)}.grid,.related .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pagegrid aside.side{order:2}}
-@media(max-width:620px){body{font-size:16px}.wrap{padding:0 14px}.hero{min-height:340px}.hero .txt{padding-top:100px}.grid,.related .grid{grid-template-columns:minmax(0,1fr)}.bar{padding:6px 14px}nav.cats{justify-content:flex-start}nav.cats a{font-size:.82rem;padding:0 8px}.logo{font-size:1.4rem}}
+@media(max-width:620px){body{font-size:16px}.wrap{padding:0 14px}.hero{min-height:340px}.hero .txt{padding-top:100px}.grid,.related .grid{grid-template-columns:minmax(0,1fr)}.catgrid{grid-template-columns:repeat(2,1fr)}.bar{padding:6px 14px}nav.cats{justify-content:flex-start}nav.cats a{font-size:.82rem;padding:0 8px}.logo{font-size:1.4rem}}
